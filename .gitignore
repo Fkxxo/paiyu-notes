@@ -1,0 +1,22 @@
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 依赖与构建产物
+node_modules/
+dist/
+.npm/
+
+# 日志与临时文件
+*.log
+_tmp/
+
+# 本地私钥（真实 ACCESS_KEY 放这里，模板见 assets/config.example.js）
+assets/config.local.js
